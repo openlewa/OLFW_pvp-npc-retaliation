@@ -2,6 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 
 name 'pvp-npc-retaliation'
+author 'openlewa'
 description 'Chance-based civilian retaliation when player uses violence'
 version '1.0.0'
 
